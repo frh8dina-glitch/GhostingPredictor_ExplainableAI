@@ -2,7 +2,7 @@
 
 Ghosting predictor for dating apps. Uses 5 ML models + SHAP explainability.
 
-## 🚀 Quick Start (One Command)
+## 🛠️Setup & Run
 
 Run this in your terminal:
 
