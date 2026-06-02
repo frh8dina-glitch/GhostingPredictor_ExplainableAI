@@ -7,26 +7,16 @@ Ghosting predictor for dating apps. Uses 5 ML models + SHAP explainability.
 Run this in your terminal:
 
 ```bash
-python run_ghostbusters.py
-```
+# 1. Create virtual environment (first time only)
+python -m venv ghost_env
 
-That's it. The script sets everything up, trains the models, and opens the app in your browser.
+# 2. Activate environment
+.\ghost_env\Scripts\activate
 
-## 🛠️ Manual Setup
-
-If you want to do things step by step:
-
-**1. Install dependencies**
-```bash
+# 3. Install dependencies
 pip install -r requirements.txt
-```
 
-**2. Train models**
-- Open `WIA1006_GhostingPredictor_ExplainableAI_v2_fixed.ipynb`
-- Run all cells
-
-**3. Launch app**
-```bash
+# 4. Run the app
 streamlit run ghostbusters_app.py
 ```
 
